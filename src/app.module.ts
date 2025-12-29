@@ -18,7 +18,6 @@ import { TypeOrmModule } from '@nestjs/typeorm';
       synchronize: true, // ❗ true only for development
     }),
     ProductModule,AssignmentModule],  //here we add modules according to the project module we created
-    
   controllers: [AppController],
   providers: [AppService],
 })
